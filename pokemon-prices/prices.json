@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16",
- "checked": "2026-12-16T21:06:07Z",
+ "updated": "2026-12-17",
+ "checked": "2026-12-17T17:57:15Z",
  "cards": {
   "ex5-1": {
    "market": 48.04,
@@ -13,12 +13,12 @@
    "pid": 83720
   },
   "ex16-4": {
-   "market": 15.35,
+   "market": 15.38,
    "reverse": null,
    "pid": 83721
   },
   "hgss4-14": {
-   "market": 2.94,
+   "market": 3.75,
    "reverse": 26.86,
    "pid": 83724
   },
@@ -28,7 +28,7 @@
    "pid": 83723
   },
   "dp3-23": {
-   "market": 2.52,
+   "market": 2.51,
    "reverse": 11.92,
    "pid": 83722
   },
@@ -44,11 +44,11 @@
   },
   "me05-034": {
    "market": 0.15,
-   "reverse": 0.25,
+   "reverse": 0.27,
    "pid": 704791
   },
   "sv09-060": {
-   "market": 0.14,
+   "market": 0.13,
    "reverse": 0.37,
    "pid": 623487
   },
@@ -63,7 +63,7 @@
    "pid": 170886
   },
   "sm7-66": {
-   "market": 3.51,
+   "market": 3.44,
    "reverse": null,
    "pid": 170887
   },
@@ -83,7 +83,7 @@
    "pid": 83725
   },
   "sv01-088": {
-   "market": 0.54,
+   "market": 0.53,
    "reverse": null,
    "pid": 487954
   },
@@ -103,72 +103,72 @@
    "pid": 170915
   },
   "sv01-229": {
-   "market": 2.03,
+   "market": 2.0,
    "reverse": null,
    "pid": 490087
   },
   "me02.5-234": {
-   "market": 5.69,
+   "market": 5.83,
    "reverse": null,
    "pid": 676046
   },
   "sma-SV61": {
-   "market": 11.85,
+   "market": 11.75,
    "reverse": null,
    "pid": 197810
   },
   "swsh11tg-TG07": {
-   "market": 2.45,
+   "market": 2.51,
    "reverse": null,
    "pid": 284267
   },
   "mep-023": {
-   "market": 21.92,
+   "market": 22.1,
    "reverse": null,
    "pid": 659612
   },
   "mep-032": {
-   "market": 3.95,
+   "market": 3.63,
    "reverse": null,
    "pid": 685510
   },
   "mep-033": {
-   "market": 8.32,
+   "market": 8.03,
    "reverse": null,
    "pid": 685511
   },
   "me02.5-265": {
-   "market": 4.96,
+   "market": 4.91,
    "reverse": null,
    "pid": 676077
   },
   "me02.5-266": {
-   "market": 2.76,
+   "market": 2.45,
    "reverse": null,
    "pid": 676078
   },
   "me02.5-267": {
-   "market": 4.14,
+   "market": 4.28,
    "reverse": null,
    "pid": 676079
   },
   "me02.5-268": {
-   "market": 3.74,
+   "market": 3.28,
    "reverse": null,
    "pid": 676080
   },
   "me02.5-269": {
-   "market": 28.37,
+   "market": 27.54,
    "reverse": null,
    "pid": 676081
   },
   "me02.5-270": {
-   "market": 2.39,
+   "market": 2.25,
    "reverse": null,
    "pid": 676082
   },
   "me02.5-271": {
-   "market": 21.13,
+   "market": 20.94,
    "reverse": null,
    "pid": 676083
   },
@@ -213,7 +213,7 @@
    "pid": 85673
   },
   "ecard3-10": {
-   "market": 687.49,
+   "market": 749.99,
    "reverse": 1599.88,
    "pid": 85669
   },
@@ -238,7 +238,7 @@
    "pid": 85675
   },
   "dp7-18": {
-   "market": 71.68,
+   "market": 71.74,
    "reverse": 231.19,
    "pid": 85676
   },
@@ -248,7 +248,7 @@
    "pid": 85681
   },
   "pl4-16": {
-   "market": 45.8,
+   "market": 46.66,
    "reverse": 260.88,
    "pid": 85677
   },
@@ -273,7 +273,7 @@
    "pid": 125253
   },
   "xy4-34": {
-   "market": 80.07,
+   "market": 79.93,
    "reverse": null,
    "pid": 94167
   },
@@ -293,7 +293,7 @@
    "pid": 94688
   },
   "xy8-60": {
-   "market": 51.78,
+   "market": 52.0,
    "reverse": null,
    "pid": 107179
   },
@@ -308,7 +308,7 @@
    "pid": 149061
   },
   "sm9-53": {
-   "market": 380.9,
+   "market": 380.1,
    "reverse": null,
    "pid": 183828
   },
@@ -333,27 +333,27 @@
    "pid": 189170
   },
   "swshp-SWSH052": {
-   "market": 134.19,
+   "market": 135.74,
    "reverse": null,
    "pid": 222072
   },
   "swshp-SWSH241": {
-   "market": 28.04,
+   "market": 28.06,
    "reverse": null,
    "pid": 285257
   },
   "swsh1-85": {
-   "market": 10.48,
+   "market": 10.55,
    "reverse": null,
    "pid": 208393
   },
   "swsh6-57": {
-   "market": 3.9,
+   "market": 4.05,
    "reverse": null,
    "pid": 241716
   },
   "swsh8-156": {
-   "market": 13.95,
+   "market": 13.97,
    "reverse": null,
    "pid": 253370
   },
@@ -363,57 +363,57 @@
    "pid": 253371
   },
   "swsh8-271": {
-   "market": 986.79,
+   "market": 977.79,
    "reverse": null,
    "pid": 253266
   },
   "swsh11-066": {
-   "market": 5.2,
+   "market": 5.04,
    "reverse": null,
    "pid": 283941
   },
   "swsh11tg-TG06": {
-   "market": 46.12,
+   "market": 46.75,
    "reverse": null,
    "pid": 284266
   },
   "sv03.5-094": {
-   "market": 2.31,
+   "market": 2.48,
    "reverse": null,
    "pid": 516663
   },
   "sv04.5-057": {
-   "market": 0.32,
-   "reverse": 1.59,
+   "market": 0.33,
+   "reverse": 1.64,
    "pid": 534419
   },
   "sv05-104": {
-   "market": 7.13,
+   "market": 7.1,
    "reverse": null,
    "pid": 542848
   },
   "sv05-193": {
-   "market": 50.86,
+   "market": 50.73,
    "reverse": null,
    "pid": 542914
   },
   "mep-073": {
-   "market": 2.49,
+   "market": 2.53,
    "reverse": null,
    "pid": 696608
   },
   "me02-056": {
-   "market": 1.58,
+   "market": 1.67,
    "reverse": null,
    "pid": 660380
   },
   "me02.5-125": {
-   "market": 1.92,
+   "market": 1.91,
    "reverse": null,
    "pid": 675937
   },
   "me02.5-284": {
-   "market": 618.58,
+   "market": 616.42,
    "reverse": null,
    "pid": 676096
   },
@@ -423,27 +423,27 @@
    "pid": 684431
   },
   "30th-090": {
-   "market": 0.7,
+   "market": 0.71,
    "reverse": null,
    "pid": 716485
   },
   "30th-154": {
-   "market": 47.91,
+   "market": 46.77,
    "reverse": null,
    "pid": 717610
   },
   "30th-c-018": {
-   "market": 38.5,
+   "market": 38.92,
    "reverse": null,
    "pid": 716198
   },
   "swshp-SWSH012": {
-   "market": 5.37,
+   "market": 5.55,
    "reverse": null,
    "pid": 206428
   },
   "swshp-SWSH031": {
-   "market": 0.76,
+   "market": 0.75,
    "reverse": null,
    "pid": 210579
   },
@@ -453,17 +453,17 @@
    "pid": 223757
   },
   "swshp-SWSH116": {
-   "market": 2.79,
+   "market": 2.82,
    "reverse": null,
    "pid": 241881
   },
   "swshp-SWSH215": {
-   "market": 1.42,
+   "market": 1.41,
    "reverse": null,
    "pid": 268444
   },
   "swshp-SWSH216": {
-   "market": 1.35,
+   "market": 1.33,
    "reverse": null,
    "pid": 268445
   },
@@ -473,27 +473,27 @@
    "pid": 268446
   },
   "swshp-SWSH218": {
-   "market": 1.76,
+   "market": 1.77,
    "reverse": null,
    "pid": 268447
   },
   "swshp-SWSH287": {
-   "market": 1.12,
+   "market": 1.14,
    "reverse": null,
    "pid": 477065
   },
   "swshp-SWSH288": {
-   "market": 1.23,
+   "market": 1.21,
    "reverse": null,
    "pid": 477066
   },
   "swshp-SWSH289": {
-   "market": 1.37,
+   "market": 1.32,
    "reverse": null,
    "pid": 477067
   },
   "swshp-SWSH290": {
-   "market": 1.53,
+   "market": 1.69,
    "reverse": null,
    "pid": 477068
   },
@@ -503,12 +503,12 @@
    "pid": 208376
   },
   "swsh1-79": {
-   "market": 1.06,
+   "market": 1.05,
    "reverse": null,
    "pid": 208377
   },
   "swsh1-80": {
-   "market": 7.03,
+   "market": 6.99,
    "reverse": null,
    "pid": 208380
   },
@@ -528,37 +528,37 @@
    "pid": 213159
   },
   "swsh4.5-35": {
-   "market": 0.3,
+   "market": 0.29,
    "reverse": 0.43,
    "pid": 232468
   },
   "swsh4.5-36": {
-   "market": 0.27,
-   "reverse": 0.42,
+   "market": 0.26,
+   "reverse": 0.4,
    "pid": 232470
   },
   "swsh4.5-37": {
-   "market": 1.02,
+   "market": 0.99,
    "reverse": null,
    "pid": 232475
   },
   "swsh4.5-38": {
-   "market": 4.21,
+   "market": 4.25,
    "reverse": null,
    "pid": 232478
   },
   "swsh4.5sv-SV044": {
-   "market": 21.28,
+   "market": 21.45,
    "reverse": null,
    "pid": 232403
   },
   "swsh5-98": {
-   "market": 0.3,
+   "market": 0.31,
    "reverse": 0.41,
    "pid": 234229
   },
   "swsh8-109": {
-   "market": 0.18,
+   "market": 0.19,
    "reverse": 0.33,
    "pid": 253267
   },
@@ -568,22 +568,22 @@
    "pid": 253393
   },
   "swsh9-095": {
-   "market": 1.38,
+   "market": 1.36,
    "reverse": null,
    "pid": 263813
   },
   "swsh12-116": {
-   "market": 0.18,
+   "market": 0.19,
    "reverse": 0.32,
    "pid": 451770
   },
   "svp-206": {
-   "market": 42.24,
+   "market": 42.13,
    "reverse": null,
    "pid": 635456
   },
   "sv04-121": {
-   "market": 0.27,
+   "market": 0.25,
    "reverse": null,
    "pid": 523796
   },
@@ -593,37 +593,37 @@
    "pid": 523887
   },
   "sv06-072": {
-   "market": 0.2,
-   "reverse": 0.22,
+   "market": 0.21,
+   "reverse": 0.21,
    "pid": 550116
   },
   "sv10-137": {
-   "market": 0.2,
-   "reverse": 0.3,
+   "market": 0.19,
+   "reverse": 0.29,
    "pid": 632944
   },
   "me05-055": {
-   "market": 0.5,
+   "market": 0.53,
    "reverse": null,
    "pid": 704812
   },
   "me05-102": {
-   "market": 3.15,
+   "market": 3.19,
    "reverse": null,
    "pid": 704859
   },
   "me05-117": {
-   "market": 58.35,
+   "market": 58.22,
    "reverse": null,
    "pid": 704874
   },
   "30th-061": {
-   "market": 0.16,
+   "market": 0.2,
    "reverse": null,
    "pid": 716460
   },
   "30th-135": {
-   "market": 1.36,
+   "market": 1.39,
    "reverse": null,
    "pid": 716223
   },
@@ -660,7 +660,7 @@
    "pid": 138133
   },
   "pack-138134": {
-   "market": 340.98,
+   "market": 341.98,
    "reverse": null,
    "pid": 138134
   },
@@ -940,7 +940,7 @@
    "pid": 98553
   },
   "pack-98549": {
-   "market": 125.26,
+   "market": 126.48,
    "reverse": null,
    "pid": 98549
   },
@@ -960,7 +960,7 @@
    "pid": 98521
   },
   "pack-98541": {
-   "market": 385.38,
+   "market": 390.83,
    "reverse": null,
    "pid": 98541
   },
@@ -975,7 +975,7 @@
    "pid": 98554
   },
   "pack-98526": {
-   "market": 715.33,
+   "market": 698.85,
    "reverse": null,
    "pid": 98526
   },
@@ -1000,7 +1000,7 @@
    "pid": 91602
   },
   "pack-91595": {
-   "market": 170.07,
+   "market": 170.46,
    "reverse": null,
    "pid": 91595
   },
@@ -1045,7 +1045,7 @@
    "pid": 111279
   },
   "pack-187238": {
-   "market": 377.5,
+   "market": 386.31,
    "reverse": null,
    "pid": 187238
   },
@@ -1060,12 +1060,12 @@
    "pid": 130013
   },
   "pack-129907": {
-   "market": 87.88,
+   "market": 88.56,
    "reverse": null,
    "pid": 129907
   },
   "pack-129385": {
-   "market": 23.88,
+   "market": 24.0,
    "reverse": null,
    "pid": 129385
   },
@@ -1095,7 +1095,7 @@
    "pid": 155662
   },
   "pack-164297": {
-   "market": 53.53,
+   "market": 53.25,
    "reverse": null,
    "pid": 164297
   },
@@ -1105,7 +1105,7 @@
    "pid": 170274
   },
   "pack-173392": {
-   "market": 120.38,
+   "market": 120.36,
    "reverse": null,
    "pid": 173392
   },
@@ -1120,7 +1120,7 @@
    "pid": 181699
   },
   "pack-187239": {
-   "market": 26.4,
+   "market": 27.4,
    "reverse": null,
    "pid": 187239
   },
@@ -1140,7 +1140,7 @@
    "pid": 198634
   },
   "pack-199263": {
-   "market": 81.0,
+   "market": 82.2,
    "reverse": null,
    "pid": 199263
   },
@@ -1160,17 +1160,17 @@
    "pid": 216852
   },
   "pack-218789": {
-   "market": 20.81,
+   "market": 20.85,
    "reverse": null,
    "pid": 218789
   },
   "pack-221312": {
-   "market": 10.45,
+   "market": 10.43,
    "reverse": null,
    "pid": 221312
   },
   "pack-232636": {
-   "market": 16.51,
+   "market": 16.61,
    "reverse": null,
    "pid": 232636
   },
@@ -1185,17 +1185,17 @@
    "pid": 236257
   },
   "pack-244337": {
-   "market": 44.73,
+   "market": 45.07,
    "reverse": null,
    "pid": 244337
   },
   "pack-248577": {
-   "market": 25.44,
+   "market": 25.42,
    "reverse": null,
    "pid": 248577
   },
   "pack-247646": {
-   "market": 20.8,
+   "market": 20.77,
    "reverse": null,
    "pid": 247646
   },
@@ -1210,7 +1210,7 @@
    "pid": 265521
   },
   "pack-274421": {
-   "market": 16.56,
+   "market": 16.55,
    "reverse": null,
    "pid": 274421
   },
@@ -1220,12 +1220,12 @@
    "pid": 277325
   },
   "pack-283388": {
-   "market": 15.38,
+   "market": 15.27,
    "reverse": null,
    "pid": 283388
   },
   "pack-453466": {
-   "market": 27.16,
+   "market": 26.78,
    "reverse": null,
    "pid": 453466
   },
@@ -1235,17 +1235,17 @@
    "pid": 476451
   },
   "pack-493976": {
-   "market": 15.26,
+   "market": 15.28,
    "reverse": null,
    "pid": 493976
   },
   "pack-501256": {
-   "market": 12.78,
+   "market": 12.83,
    "reverse": null,
    "pid": 501256
   },
   "pack-504467": {
-   "market": 29.75,
+   "market": 29.62,
    "reverse": null,
    "pid": 504467
   },
@@ -1255,7 +1255,7 @@
    "pid": 512822
   },
   "pack-528038": {
-   "market": 25.93,
+   "market": 25.89,
    "reverse": null,
    "pid": 528038
   },
@@ -1280,77 +1280,77 @@
    "pid": 557331
   },
   "pack-565604": {
-   "market": 8.73,
+   "market": 8.77,
    "reverse": null,
    "pid": 565604
   },
   "pack-593294": {
-   "market": 12.87,
+   "market": 13.31,
    "reverse": null,
    "pid": 593294
   },
   "pack-610935": {
-   "market": 6.61,
+   "market": 6.6,
    "reverse": null,
    "pid": 610935
   },
   "pack-624683": {
-   "market": 8.17,
+   "market": 8.11,
    "reverse": null,
    "pid": 624683
   },
   "pack-630434": {
-   "market": 10.52,
+   "market": 10.54,
    "reverse": null,
    "pid": 630434
   },
   "pack-630699": {
-   "market": 9.87,
+   "market": 9.95,
    "reverse": null,
    "pid": 630699
   },
   "pack-644352": {
-   "market": 8.59,
+   "market": 8.6,
    "reverse": null,
    "pid": 644352
   },
   "pack-654144": {
-   "market": 11.03,
+   "market": 11.26,
    "reverse": null,
    "pid": 654144
   },
   "pack-672434": {
-   "market": 10.39,
+   "market": 10.8,
    "reverse": null,
    "pid": 672434
   },
   "pack-672398": {
-   "market": 5.85,
+   "market": 5.8,
    "reverse": null,
    "pid": 672398
   },
   "pack-684446": {
-   "market": 6.0,
+   "market": 6.03,
    "reverse": null,
    "pid": 684446
   },
   "pack-692944": {
-   "market": 6.51,
+   "market": 6.62,
    "reverse": null,
    "pid": 692944
   },
   "pack-696613": {
-   "market": 8.13,
+   "market": 8.41,
    "reverse": null,
    "pid": 696613
   },
   "pack-704192": {
-   "market": 68.08,
+   "market": 67.33,
    "reverse": null,
    "pid": 704192
   },
   "pack-712099": {
-   "market": 6.4,
+   "market": 6.55,
    "reverse": null,
    "pid": 712099
   },
@@ -1400,7 +1400,7 @@
    "pid": 190537
   },
   "pack-189810": {
-   "market": 19.87,
+   "market": 19.79,
    "reverse": null,
    "pid": 189810
   },
@@ -1470,12 +1470,12 @@
    "pid": 282530
   },
   "pack-280301": {
-   "market": 2.33,
+   "market": 2.34,
    "reverse": null,
    "pid": 280301
   },
   "pack-482138": {
-   "market": 62.54,
+   "market": 62.14,
    "reverse": null,
    "pid": 482138
   },
@@ -1485,27 +1485,27 @@
    "pid": 488324
   },
   "pack-517551": {
-   "market": 19.36,
+   "market": 19.27,
    "reverse": null,
    "pid": 517551
   },
   "pack-551628": {
-   "market": 9.56,
+   "market": 9.66,
    "reverse": null,
    "pid": 551628
   },
   "pack-577596": {
-   "market": 9.88,
+   "market": 9.91,
    "reverse": null,
    "pid": 577596
   },
   "pack-639713": {
-   "market": 7.21,
+   "market": 7.25,
    "reverse": null,
    "pid": 639713
   },
   "pack-649191": {
-   "market": 7.96,
+   "market": 7.91,
    "reverse": null,
    "pid": 649191
   },
@@ -1515,7 +1515,7 @@
    "pid": 670914
   },
   "pack-704373": {
-   "market": 6.52,
+   "market": 6.64,
    "reverse": null,
    "pid": 704373
   },
@@ -1525,7 +1525,7 @@
    "pid": 530756
   },
   "pack-505945": {
-   "market": 1.88,
+   "market": 1.91,
    "reverse": null,
    "pid": 505945
   },
@@ -1535,7 +1535,7 @@
    "pid": 516527
   },
   "pack-579930": {
-   "market": 2.59,
+   "market": 2.55,
    "reverse": null,
    "pid": 579930
   },
@@ -1545,7 +1545,7 @@
    "pid": 615609
   },
   "pack-694977": {
-   "market": 43.29,
+   "market": 42.54,
    "reverse": null,
    "pid": 694977
   },
@@ -1555,13 +1555,13 @@
    "pid": 701484
   },
   "pack-701485": {
-   "market": 14.99,
+   "market": 14.93,
    "reverse": null,
    "pid": 701485
   }
  },
  "previous": {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "cards": {
    "ex5-1": {
     "market": 48.04,
@@ -1599,17 +1599,17 @@
     "pid": 98067
    },
    "xy6-32": {
-    "market": 0.97,
+    "market": 0.96,
     "reverse": 4.37,
     "pid": 98068
    },
    "me05-034": {
     "market": 0.15,
-    "reverse": 0.23,
+    "reverse": 0.25,
     "pid": 704791
    },
    "sv09-060": {
-    "market": 0.15,
+    "market": 0.14,
     "reverse": 0.37,
     "pid": 623487
    },
@@ -1619,7 +1619,7 @@
     "pid": 241724
    },
    "sm7-65": {
-    "market": 0.62,
+    "market": 0.64,
     "reverse": 6.04,
     "pid": 170886
    },
@@ -1630,7 +1630,7 @@
    },
    "swsh4-68": {
     "market": 0.38,
-    "reverse": 0.5,
+    "reverse": 0.49,
     "pid": 226472
    },
    "swsh11-073": {
@@ -1644,7 +1644,7 @@
     "pid": 83725
    },
    "sv01-088": {
-    "market": 0.55,
+    "market": 0.54,
     "reverse": null,
     "pid": 487954
    },
@@ -1664,72 +1664,72 @@
     "pid": 170915
    },
    "sv01-229": {
-    "market": 1.95,
+    "market": 2.03,
     "reverse": null,
     "pid": 490087
    },
    "me02.5-234": {
-    "market": 6.35,
+    "market": 5.69,
     "reverse": null,
     "pid": 676046
    },
    "sma-SV61": {
-    "market": 11.93,
+    "market": 11.85,
     "reverse": null,
     "pid": 197810
    },
    "swsh11tg-TG07": {
-    "market": 2.67,
+    "market": 2.45,
     "reverse": null,
     "pid": 284267
    },
    "mep-023": {
-    "market": 21.87,
+    "market": 21.92,
     "reverse": null,
     "pid": 659612
    },
    "mep-032": {
-    "market": 4.15,
+    "market": 3.95,
     "reverse": null,
     "pid": 685510
    },
    "mep-033": {
-    "market": 8.25,
+    "market": 8.32,
     "reverse": null,
     "pid": 685511
    },
    "me02.5-265": {
-    "market": 4.8,
+    "market": 4.96,
     "reverse": null,
     "pid": 676077
    },
    "me02.5-266": {
-    "market": 2.73,
+    "market": 2.76,
     "reverse": null,
     "pid": 676078
    },
    "me02.5-267": {
-    "market": 4.32,
+    "market": 4.14,
     "reverse": null,
     "pid": 676079
    },
    "me02.5-268": {
-    "market": 3.45,
+    "market": 3.74,
     "reverse": null,
     "pid": 676080
    },
    "me02.5-269": {
-    "market": 28.25,
+    "market": 28.37,
     "reverse": null,
     "pid": 676081
    },
    "me02.5-270": {
-    "market": 2.46,
+    "market": 2.39,
     "reverse": null,
     "pid": 676082
    },
    "me02.5-271": {
-    "market": 21.16,
+    "market": 21.13,
     "reverse": null,
     "pid": 676083
    },
@@ -1764,7 +1764,7 @@
     "pid": 85670
    },
    "ecard1-13": {
-    "market": 650.5,
+    "market": 544.49,
     "reverse": null,
     "pid": 85671
    },
@@ -1784,12 +1784,12 @@
     "pid": 85668
    },
    "ex6-108": {
-    "market": 3519.99,
+    "market": 5499.99,
     "reverse": null,
     "pid": 85680
    },
    "ex12-5": {
-    "market": 236.72,
+    "market": 232.43,
     "reverse": null,
     "pid": 85674
    },
@@ -1814,7 +1814,7 @@
     "pid": 85677
    },
    "pl4-17": {
-    "market": 102.17,
+    "market": 102.29,
     "reverse": 169.98,
     "pid": 85678
    },
@@ -1834,7 +1834,7 @@
     "pid": 125253
    },
    "xy4-34": {
-    "market": 80.3,
+    "market": 80.07,
     "reverse": null,
     "pid": 94167
    },
@@ -1869,7 +1869,7 @@
     "pid": 149061
    },
    "sm9-53": {
-    "market": 380.1,
+    "market": 380.9,
     "reverse": null,
     "pid": 183828
    },
@@ -1879,7 +1879,7 @@
     "pid": 183829
    },
    "sm9-165": {
-    "market": 2574.69,
+    "market": 2808.5,
     "reverse": null,
     "pid": 183830
    },
@@ -1889,7 +1889,7 @@
     "pid": 183831
    },
    "sm10-70": {
-    "market": 21.84,
+    "market": 21.95,
     "reverse": 71.1,
     "pid": 189170
    },
@@ -1899,127 +1899,127 @@
     "pid": 222072
    },
    "swshp-SWSH241": {
-    "market": 27.92,
+    "market": 28.04,
     "reverse": null,
     "pid": 285257
    },
    "swsh1-85": {
-    "market": 10.26,
+    "market": 10.48,
     "reverse": null,
     "pid": 208393
    },
    "swsh6-57": {
-    "market": 3.61,
+    "market": 3.9,
     "reverse": null,
     "pid": 241716
    },
    "swsh8-156": {
-    "market": 14.09,
+    "market": 13.95,
     "reverse": null,
     "pid": 253370
    },
    "swsh8-157": {
-    "market": 45.15,
+    "market": 45.35,
     "reverse": null,
     "pid": 253371
    },
    "swsh8-271": {
-    "market": 982.26,
+    "market": 986.79,
     "reverse": null,
     "pid": 253266
    },
    "swsh11-066": {
-    "market": 5.09,
+    "market": 5.2,
     "reverse": null,
     "pid": 283941
    },
    "swsh11tg-TG06": {
-    "market": 44.23,
+    "market": 46.12,
     "reverse": null,
     "pid": 284266
    },
    "sv03.5-094": {
-    "market": 2.38,
+    "market": 2.31,
     "reverse": null,
     "pid": 516663
    },
    "sv04.5-057": {
     "market": 0.32,
-    "reverse": 1.48,
+    "reverse": 1.59,
     "pid": 534419
    },
    "sv05-104": {
-    "market": 7.22,
+    "market": 7.13,
     "reverse": null,
     "pid": 542848
    },
    "sv05-193": {
-    "market": 51.06,
+    "market": 50.86,
     "reverse": null,
     "pid": 542914
    },
    "mep-073": {
-    "market": 2.66,
+    "market": 2.49,
     "reverse": null,
     "pid": 696608
    },
    "me02-056": {
-    "market": 1.73,
+    "market": 1.58,
     "reverse": null,
     "pid": 660380
    },
    "me02.5-125": {
-    "market": 1.77,
+    "market": 1.92,
     "reverse": null,
     "pid": 675937
    },
    "me02.5-284": {
-    "market": 615.94,
+    "market": 618.58,
     "reverse": null,
     "pid": 676096
    },
    "me03-050": {
-    "market": 0.51,
+    "market": 0.5,
     "reverse": null,
     "pid": 684431
    },
    "30th-090": {
-    "market": 0.63,
+    "market": 0.7,
     "reverse": null,
     "pid": 716485
    },
    "30th-154": {
-    "market": 49.15,
+    "market": 47.91,
     "reverse": null,
     "pid": 717610
    },
    "30th-c-018": {
-    "market": 38.38,
+    "market": 38.5,
     "reverse": null,
     "pid": 716198
    },
    "swshp-SWSH012": {
-    "market": 5.24,
+    "market": 5.37,
     "reverse": null,
     "pid": 206428
    },
    "swshp-SWSH031": {
-    "market": 0.75,
+    "market": 0.76,
     "reverse": null,
     "pid": 210579
    },
    "swshp-SWSH056": {
-    "market": 1.64,
+    "market": 1.65,
     "reverse": null,
     "pid": 223757
    },
    "swshp-SWSH116": {
-    "market": 2.77,
+    "market": 2.79,
     "reverse": null,
     "pid": 241881
    },
    "swshp-SWSH215": {
-    "market": 1.38,
+    "market": 1.42,
     "reverse": null,
     "pid": 268444
    },
@@ -2029,7 +2029,7 @@
     "pid": 268445
    },
    "swshp-SWSH217": {
-    "market": 1.61,
+    "market": 1.6,
     "reverse": null,
     "pid": 268446
    },
@@ -2039,87 +2039,87 @@
     "pid": 268447
    },
    "swshp-SWSH287": {
-    "market": 1.14,
+    "market": 1.12,
     "reverse": null,
     "pid": 477065
    },
    "swshp-SWSH288": {
-    "market": 1.25,
+    "market": 1.23,
     "reverse": null,
     "pid": 477066
    },
    "swshp-SWSH289": {
-    "market": 1.45,
+    "market": 1.37,
     "reverse": null,
     "pid": 477067
    },
    "swshp-SWSH290": {
-    "market": 1.61,
+    "market": 1.53,
     "reverse": null,
     "pid": 477068
    },
    "swsh1-78": {
-    "market": 0.5,
-    "reverse": 1.62,
+    "market": 0.49,
+    "reverse": 1.6,
     "pid": 208376
    },
    "swsh1-79": {
-    "market": 1.11,
+    "market": 1.06,
     "reverse": null,
     "pid": 208377
    },
    "swsh1-80": {
-    "market": 6.63,
+    "market": 7.03,
     "reverse": null,
     "pid": 208380
    },
    "swsh1-190": {
-    "market": 15.69,
+    "market": 16.44,
     "reverse": null,
     "pid": 208378
    },
    "swsh1-204": {
-    "market": 25.77,
+    "market": 25.76,
     "reverse": null,
     "pid": 208381
    },
    "swsh2-73": {
     "market": 0.27,
-    "reverse": 1.15,
+    "reverse": 1.13,
     "pid": 213159
    },
    "swsh4.5-35": {
-    "market": 0.29,
-    "reverse": 0.42,
+    "market": 0.3,
+    "reverse": 0.43,
     "pid": 232468
    },
    "swsh4.5-36": {
-    "market": 0.23,
-    "reverse": 0.45,
+    "market": 0.27,
+    "reverse": 0.42,
     "pid": 232470
    },
    "swsh4.5-37": {
-    "market": 1.04,
+    "market": 1.02,
     "reverse": null,
     "pid": 232475
    },
    "swsh4.5-38": {
-    "market": 4.06,
+    "market": 4.21,
     "reverse": null,
     "pid": 232478
    },
    "swsh4.5sv-SV044": {
-    "market": 21.04,
+    "market": 21.28,
     "reverse": null,
     "pid": 232403
    },
    "swsh5-98": {
-    "market": 0.29,
+    "market": 0.3,
     "reverse": 0.41,
     "pid": 234229
    },
    "swsh8-109": {
-    "market": 0.21,
+    "market": 0.18,
     "reverse": 0.33,
     "pid": 253267
    },
@@ -2129,17 +2129,17 @@
     "pid": 253393
    },
    "swsh9-095": {
-    "market": 1.43,
+    "market": 1.38,
     "reverse": null,
     "pid": 263813
    },
    "swsh12-116": {
     "market": 0.18,
-    "reverse": 0.33,
+    "reverse": 0.32,
     "pid": 451770
    },
    "svp-206": {
-    "market": 42.29,
+    "market": 42.24,
     "reverse": null,
     "pid": 635456
    },
@@ -2149,42 +2149,42 @@
     "pid": 523796
    },
    "sv04-206": {
-    "market": 56.73,
+    "market": 56.61,
     "reverse": null,
     "pid": 523887
    },
    "sv06-072": {
-    "market": 0.19,
+    "market": 0.2,
     "reverse": 0.22,
     "pid": 550116
    },
    "sv10-137": {
-    "market": 0.19,
-    "reverse": 0.31,
+    "market": 0.2,
+    "reverse": 0.3,
     "pid": 632944
    },
    "me05-055": {
-    "market": 0.49,
+    "market": 0.5,
     "reverse": null,
     "pid": 704812
    },
    "me05-102": {
-    "market": 3.35,
+    "market": 3.15,
     "reverse": null,
     "pid": 704859
    },
    "me05-117": {
-    "market": 58.88,
+    "market": 58.35,
     "reverse": null,
     "pid": 704874
    },
    "30th-061": {
-    "market": 0.17,
+    "market": 0.16,
     "reverse": null,
     "pid": 716460
    },
    "30th-135": {
-    "market": 1.41,
+    "market": 1.36,
     "reverse": null,
     "pid": 716223
    },
@@ -2211,12 +2211,12 @@
     "pid": 138128
    },
    "pack-138129": {
-    "market": 332.88,
+    "market": 335.22,
     "reverse": null,
     "pid": 138129
    },
    "pack-138133": {
-    "market": 672.12,
+    "market": 672.67,
     "reverse": null,
     "pid": 138133
    },
@@ -2226,7 +2226,7 @@
     "pid": 138134
    },
    "pack-138149": {
-    "market": 476.32,
+    "market": 492.11,
     "reverse": null,
     "pid": 138149
    },
@@ -2334,7 +2334,7 @@
     "pid": 98558
    },
    "pack-98565": {
-    "market": 565.62,
+    "market": 578.75,
     "reverse": null,
     "pid": 98565
    },
@@ -2386,7 +2386,7 @@
    "pack-98944": {
     "market": null,
     "reverse": null,
-    "listed": 50005.0,
+    "listed": 50009.99,
     "pid": 98944
    },
    "pack-98557": {
@@ -2576,7 +2576,7 @@
     "pid": 94622
    },
    "pack-97751": {
-    "market": 111.97,
+    "market": 110.64,
     "reverse": null,
     "pid": 97751
    },
@@ -2606,7 +2606,7 @@
     "pid": 111279
    },
    "pack-187238": {
-    "market": 366.75,
+    "market": 377.5,
     "reverse": null,
     "pid": 187238
    },
@@ -2616,12 +2616,12 @@
     "pid": 168114
    },
    "pack-130013": {
-    "market": 34.1,
+    "market": 34.3,
     "reverse": null,
     "pid": 130013
    },
    "pack-129907": {
-    "market": 84.88,
+    "market": 87.88,
     "reverse": null,
     "pid": 129907
    },
@@ -2631,12 +2631,12 @@
     "pid": 129385
    },
    "pack-129889": {
-    "market": 35.91,
+    "market": 36.75,
     "reverse": null,
     "pid": 129889
    },
    "pack-133774": {
-    "market": 33.03,
+    "market": 32.82,
     "reverse": null,
     "pid": 133774
    },
@@ -2646,7 +2646,7 @@
     "pid": 155880
    },
    "pack-146996": {
-    "market": 22.57,
+    "market": 22.72,
     "reverse": null,
     "pid": 146996
    },
@@ -2671,7 +2671,7 @@
     "pid": 173392
    },
    "pack-175510": {
-    "market": 57.11,
+    "market": 57.53,
     "reverse": null,
     "pid": 175510
    },
@@ -2681,22 +2681,22 @@
     "pid": 181699
    },
    "pack-187239": {
-    "market": 26.2,
+    "market": 26.4,
     "reverse": null,
     "pid": 187239
    },
    "pack-185718": {
-    "market": 70.09,
+    "market": 70.49,
     "reverse": null,
     "pid": 185718
    },
    "pack-191883": {
-    "market": 85.95,
+    "market": 86.7,
     "reverse": null,
     "pid": 191883
    },
    "pack-198634": {
-    "market": 48.53,
+    "market": 48.5,
     "reverse": null,
     "pid": 198634
    },
@@ -2706,7 +2706,7 @@
     "pid": 199263
    },
    "pack-206028": {
-    "market": 12.02,
+    "market": 12.1,
     "reverse": null,
     "pid": 206028
    },
@@ -2716,12 +2716,12 @@
     "pid": 210562
    },
    "pack-216852": {
-    "market": 10.62,
+    "market": 10.7,
     "reverse": null,
     "pid": 216852
    },
    "pack-218789": {
-    "market": 20.86,
+    "market": 20.81,
     "reverse": null,
     "pid": 218789
    },
@@ -2741,22 +2741,22 @@
     "pid": 229276
    },
    "pack-236257": {
-    "market": 12.54,
+    "market": 12.57,
     "reverse": null,
     "pid": 236257
    },
    "pack-244337": {
-    "market": 44.69,
+    "market": 44.73,
     "reverse": null,
     "pid": 244337
    },
    "pack-248577": {
-    "market": 25.45,
+    "market": 25.44,
     "reverse": null,
     "pid": 248577
    },
    "pack-247646": {
-    "market": 21.07,
+    "market": 20.8,
     "reverse": null,
     "pid": 247646
    },
@@ -2766,27 +2766,27 @@
     "pid": 256124
    },
    "pack-265521": {
-    "market": 11.97,
+    "market": 11.89,
     "reverse": null,
     "pid": 265521
    },
    "pack-274421": {
-    "market": 16.57,
+    "market": 16.56,
     "reverse": null,
     "pid": 274421
    },
    "pack-277325": {
-    "market": 19.59,
+    "market": 19.47,
     "reverse": null,
     "pid": 277325
    },
    "pack-283388": {
-    "market": 15.52,
+    "market": 15.38,
     "reverse": null,
     "pid": 283388
    },
    "pack-453466": {
-    "market": 27.35,
+    "market": 27.16,
     "reverse": null,
     "pid": 453466
    },
@@ -2796,37 +2796,37 @@
     "pid": 476451
    },
    "pack-493976": {
-    "market": 15.22,
+    "market": 15.26,
     "reverse": null,
     "pid": 493976
    },
    "pack-501256": {
-    "market": 12.76,
+    "market": 12.78,
     "reverse": null,
     "pid": 501256
    },
    "pack-504467": {
-    "market": 29.89,
+    "market": 29.75,
     "reverse": null,
     "pid": 504467
    },
    "pack-512822": {
-    "market": 8.89,
+    "market": 8.91,
     "reverse": null,
     "pid": 512822
    },
    "pack-528038": {
-    "market": 25.92,
+    "market": 25.93,
     "reverse": null,
     "pid": 528038
    },
    "pack-532841": {
-    "market": 11.82,
+    "market": 11.89,
     "reverse": null,
     "pid": 532841
    },
    "pack-543843": {
-    "market": 9.38,
+    "market": 9.43,
     "reverse": null,
     "pid": 543843
    },
@@ -2836,82 +2836,82 @@
     "pid": 552997
    },
    "pack-557331": {
-    "market": 10.45,
+    "market": 10.53,
     "reverse": null,
     "pid": 557331
    },
    "pack-565604": {
-    "market": 8.74,
+    "market": 8.73,
     "reverse": null,
     "pid": 565604
    },
    "pack-593294": {
-    "market": 13.19,
+    "market": 12.87,
     "reverse": null,
     "pid": 593294
    },
    "pack-610935": {
-    "market": 6.92,
+    "market": 6.61,
     "reverse": null,
     "pid": 610935
    },
    "pack-624683": {
-    "market": 8.37,
+    "market": 8.17,
     "reverse": null,
     "pid": 624683
    },
    "pack-630434": {
-    "market": 10.63,
+    "market": 10.52,
     "reverse": null,
     "pid": 630434
    },
    "pack-630699": {
-    "market": 9.88,
+    "market": 9.87,
     "reverse": null,
     "pid": 630699
    },
    "pack-644352": {
-    "market": 8.83,
+    "market": 8.59,
     "reverse": null,
     "pid": 644352
    },
    "pack-654144": {
-    "market": 10.87,
+    "market": 11.03,
     "reverse": null,
     "pid": 654144
    },
    "pack-672434": {
-    "market": 10.92,
+    "market": 10.39,
     "reverse": null,
     "pid": 672434
    },
    "pack-672398": {
-    "market": 5.94,
+    "market": 5.85,
     "reverse": null,
     "pid": 672398
    },
    "pack-684446": {
-    "market": 5.89,
+    "market": 6.0,
     "reverse": null,
     "pid": 684446
    },
    "pack-692944": {
-    "market": 6.53,
+    "market": 6.51,
     "reverse": null,
     "pid": 692944
    },
    "pack-696613": {
-    "market": 8.25,
+    "market": 8.13,
     "reverse": null,
     "pid": 696613
    },
    "pack-704192": {
-    "market": 68.12,
+    "market": 68.08,
     "reverse": null,
     "pid": 704192
    },
    "pack-712099": {
-    "market": 6.54,
+    "market": 6.4,
     "reverse": null,
     "pid": 712099
    },
@@ -2961,7 +2961,7 @@
     "pid": 190537
    },
    "pack-189810": {
-    "market": 19.99,
+    "market": 19.87,
     "reverse": null,
     "pid": 189810
    },
@@ -3026,27 +3026,27 @@
     "pid": 232770
    },
    "pack-282530": {
-    "market": 9.22,
+    "market": 9.23,
     "reverse": null,
     "pid": 282530
    },
    "pack-280301": {
-    "market": 2.28,
+    "market": 2.33,
     "reverse": null,
     "pid": 280301
    },
    "pack-482138": {
-    "market": 62.94,
+    "market": 62.54,
     "reverse": null,
     "pid": 482138
    },
    "pack-488324": {
-    "market": 48.83,
+    "market": 48.28,
     "reverse": null,
     "pid": 488324
    },
    "pack-517551": {
-    "market": 19.32,
+    "market": 19.36,
     "reverse": null,
     "pid": 517551
    },
@@ -3056,7 +3056,7 @@
     "pid": 551628
    },
    "pack-577596": {
-    "market": 9.85,
+    "market": 9.88,
     "reverse": null,
     "pid": 577596
    },
@@ -3066,17 +3066,17 @@
     "pid": 639713
    },
    "pack-649191": {
-    "market": 7.97,
+    "market": 7.96,
     "reverse": null,
     "pid": 649191
    },
    "pack-670914": {
-    "market": 6.73,
+    "market": 6.56,
     "reverse": null,
     "pid": 670914
    },
    "pack-704373": {
-    "market": 6.41,
+    "market": 6.52,
     "reverse": null,
     "pid": 704373
    },
@@ -3091,7 +3091,7 @@
     "pid": 505945
    },
    "pack-516527": {
-    "market": 7.6,
+    "market": 7.62,
     "reverse": null,
     "pid": 516527
    },
@@ -3101,17 +3101,17 @@
     "pid": 579930
    },
    "pack-615609": {
-    "market": 9.52,
+    "market": 9.57,
     "reverse": null,
     "pid": 615609
    },
    "pack-694977": {
-    "market": 43.46,
+    "market": 43.29,
     "reverse": null,
     "pid": 694977
    },
    "pack-701484": {
-    "market": 14.55,
+    "market": 14.63,
     "reverse": null,
     "pid": 701484
    },
